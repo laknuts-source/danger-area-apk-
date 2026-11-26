@@ -1,0 +1,8 @@
+{
+  "name": " Danger Area",
+  "description": "Kill em all",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
